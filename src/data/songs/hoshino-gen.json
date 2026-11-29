@@ -1,0 +1,101 @@
+[
+  {
+    "id": "hoshino-watashi",
+    "title": "私",
+    "artist": "星野源",
+    "vocalistId": "hoshino-gen",
+    "lowest": "mid1C#",
+    "highest": "hiA",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/22034",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "hoshino-gag",
+    "title": "ギャグ",
+    "artist": "星野源",
+    "vocalistId": "hoshino-gen",
+    "lowest": "mid1B",
+    "highest": "mid2G",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/89461",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "hoshino-ichi-ni-san",
+    "title": "いち に さん",
+    "artist": "星野源",
+    "vocalistId": "hoshino-gen",
+    "lowest": "mid1F",
+    "highest": "hiB",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/129021",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "hoshino-star",
+    "title": "Star",
+    "artist": "星野源",
+    "vocalistId": "hoshino-gen",
+    "lowest": "mid1D#",
+    "highest": "hiC",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/159368",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "hoshino-umarekawari",
+    "title": "生まれ変わり",
+    "artist": "星野源",
+    "vocalistId": "hoshino-gen",
+    "lowest": "mid1C",
+    "highest": "mid2G",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/102320",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "hoshino-yosou",
+    "title": "予想",
+    "artist": "星野源",
+    "vocalistId": "hoshino-gen",
+    "lowest": "mid1C#",
+    "highest": "mid2D",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/143595",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "hoshino-shiranai",
+    "title": "知らない",
+    "artist": "星野源",
+    "vocalistId": "hoshino-gen",
+    "lowest": "mid1D",
+    "highest": "mid2F#",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/129934",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "hoshino-goo",
+    "title": "グー",
+    "artist": "星野源",
+    "vocalistId": "hoshino-gen",
+    "lowest": "mid1A#",
+    "highest": "mid2B",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/143799",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "hoshino-yonaka-uta",
+    "title": "夜中唄",
+    "artist": "星野源",
+    "vocalistId": "hoshino-gen",
+    "lowest": "mid1A",
+    "highest": "mid2E",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/143800",
+    "researchedAt": "2026-11-29"
+  }
+]

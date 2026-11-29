@@ -1,0 +1,77 @@
+@import 'tailwindcss';
+
+/*
+ * デザイントークン。黒〜濃紺をベースに、青(地声)・紫(裏声)・緑(無理なく歌える音域)をアクセントにする。
+ * 色の意味はアプリ全体で統一する(地声=青、裏声=紫、無理なく歌える=緑)。
+ */
+@theme {
+  --color-bg: #070b16;
+  --color-surface: #0e1424;
+  --color-surface-2: #151c31;
+  --color-surface-3: #1d2640;
+  --color-border: #232c47;
+  --color-border-strong: #34406a;
+  --color-text: #e9edf9;
+  --color-muted: #94a0c0;
+  --color-chest: #4f8cff;
+  --color-chest-soft: #1c3366;
+  --color-falsetto: #a47bff;
+  --color-falsetto-soft: #3b2a6b;
+  --color-comfort: #34d399;
+  --color-comfort-soft: #0f4a3a;
+  --color-warn: #fbbf24;
+  --color-danger: #f87171;
+  --color-artist: #f0b34a;
+
+  --font-sans:
+    'Inter', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', system-ui,
+    sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, monospace;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* キーボード操作時のフォーカスを、暗い背景でも見えるようにする */
+:focus-visible {
+  outline: 2px solid var(--color-chest);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* 数値の桁が揃うようにする */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* スマホの横スクロール領域でスクロールバーを目立たせない */
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border-strong) transparent;
+}

@@ -1,0 +1,111 @@
+[
+  {
+    "id": "yonezu-kenshi",
+    "name": "米津玄師",
+    "group": null,
+    "creditedNames": ["米津玄師"],
+    "actualLimits": { "lowest": null, "chestHighest": null, "falsettoHighest": null, "sources": [] },
+    "sources": [
+      {
+        "label": "KeyTune 米津玄師の楽曲一覧(108曲)",
+        "url": "https://keytube.net/artist/detail/1",
+        "note": "曲ごとの最低音・最高音のみ掲載。アーティスト本人の最低音・地声最高音・裏声最高音の記載は無い。"
+      }
+    ],
+    "notes": [
+      "本人の実際の発声限界(最低音・地声最高音・裏声最高音)は、信頼できる公開情報で確認できなかったため「未確認」としています。",
+      "「楽曲上の音域」は、収録した楽曲の曲別データから集計した参考値です。曲別データの大半は声の周波数解析による推定で、実際の音域とずれる場合があります。",
+      "地声と裏声を区別して確認できたのは「vivi」(監修情報)のみです。"
+    ],
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "iguchi-satoru",
+    "name": "井口理",
+    "group": "King Gnu",
+    "creditedNames": ["King Gnu"],
+    "actualLimits": { "lowest": null, "chestHighest": null, "falsettoHighest": null, "sources": [] },
+    "sources": [
+      {
+        "label": "KeyTune King Gnuの楽曲一覧(47曲)",
+        "url": "https://keytube.net/artist/detail/4",
+        "note": "曲ごとの最低音・最高音のみ掲載。歌唱者(井口理/常田大希)の区別や、本人の音域の記載は無い。"
+      },
+      {
+        "label": "Wikipedia 井口理",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E5%8F%A3%E7%90%86",
+        "note": "音域(最低音・最高音)の記載は確認できなかった。声種について「本人はテノールである」との記述があるのみ。"
+      }
+    ],
+    "notes": [
+      "King Gnuの楽曲には井口理と常田大希の歌唱パートが混在します。出典の曲別データは歌唱者を区別していないため、井口理本人の音域としては集計していません。",
+      "歌唱者が井口理だと確認できた楽曲データを追加すると、楽曲上の音域が自動で集計されます(楽曲データの vocalistId に \"iguchi-satoru\" を指定)。",
+      "本人の実際の発声限界は、信頼できる公開情報で確認できなかったため「未確認」です。"
+    ],
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "fukase",
+    "name": "Fukase",
+    "group": "SEKAI NO OWARI",
+    "creditedNames": ["SEKAI NO OWARI"],
+    "actualLimits": { "lowest": null, "chestHighest": null, "falsettoHighest": null, "sources": [] },
+    "sources": [
+      {
+        "label": "KeyTune SEKAI NO OWARIの楽曲一覧(90曲)",
+        "url": "https://keytube.net/artist/detail/67",
+        "note": "曲ごとの最低音・最高音のみ掲載。本人の音域の記載は無い。"
+      },
+      {
+        "label": "Wikipedia Fukase",
+        "url": "https://ja.wikipedia.org/wiki/Fukase",
+        "note": "全文を確認したが、音域(最低音・最高音)の記載は無かった。"
+      }
+    ],
+    "notes": [
+      "SEKAI NO OWARIの楽曲データを、メインボーカルであるFukaseの楽曲上の音域として集計しています。バンドでの役割に基づく集計で、曲ごとの歌唱パートまでは出典で確認していません。",
+      "本人の実際の発声限界は、信頼できる公開情報で確認できなかったため「未確認」です。",
+      "曲別データは声の周波数解析による推定が中心で、実際の音域とずれる場合があります。"
+    ],
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "yamaguchi-ichiro",
+    "name": "山口一郎",
+    "group": "サカナクション",
+    "creditedNames": ["サカナクション"],
+    "actualLimits": { "lowest": null, "chestHighest": null, "falsettoHighest": null, "sources": [] },
+    "sources": [
+      {
+        "label": "KeyTune サカナクションの楽曲一覧(73曲)",
+        "url": "https://keytube.net/artist/detail/80",
+        "note": "曲ごとの最低音・最高音のみ掲載。本人の音域の記載は無い。"
+      }
+    ],
+    "notes": [
+      "サカナクションの楽曲データを、ボーカルである山口一郎の楽曲上の音域として集計しています。バンドでの役割に基づく集計で、曲ごとの歌唱パートまでは出典で確認していません。",
+      "「スローモーション」「陽炎」「白波トップウォーター」は、出典ページ内で曲の説明や発売日が食い違っていたため、データから除外しています。",
+      "本人の実際の発声限界は、信頼できる公開情報で確認できなかったため「未確認」です。"
+    ],
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "hoshino-gen",
+    "name": "星野源",
+    "group": null,
+    "creditedNames": ["星野源"],
+    "actualLimits": { "lowest": null, "chestHighest": null, "falsettoHighest": null, "sources": [] },
+    "sources": [
+      {
+        "label": "KeyTune 星野源の楽曲一覧(112曲)",
+        "url": "https://keytube.net/artist/detail/59",
+        "note": "曲ごとの最低音・最高音のみ掲載。本人の音域の記載は無い。"
+      }
+    ],
+    "notes": [
+      "本人の実際の発声限界は、信頼できる公開情報で確認できなかったため「未確認」です。",
+      "収録した曲別データはすべて監修されていない自動解析の推定値です。実際の音域とずれる場合があります。"
+    ],
+    "researchedAt": "2026-11-29"
+  }
+]

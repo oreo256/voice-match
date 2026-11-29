@@ -1,0 +1,37 @@
+[
+  {
+    "id": "king-gnu-ichizu",
+    "title": "一途",
+    "artist": "King Gnu",
+    "vocalNote": "出典は歌唱者(井口理/常田大希)を区別していないため、井口理の集計には含めていません。",
+    "lowest": "mid1F#",
+    "highest": "hiD",
+    "quality": "partial",
+    "sourceUrl": "https://keytube.net/song/detail/63952",
+    "note": "最低音は監修欄の mid1F# を採用。最高音は自動解析値。",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "king-gnu-the-hole",
+    "title": "The Hole",
+    "artist": "King Gnu",
+    "vocalNote": "出典は歌唱者(井口理/常田大希)を区別していないため、井口理の集計には含めていません。",
+    "lowest": "mid1D#",
+    "highest": "hiD",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/66",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "king-gnu-slumberland",
+    "title": "Slumberland",
+    "artist": "King Gnu",
+    "vocalNote": "出典は歌唱者(井口理/常田大希)を区別していないため、井口理の集計には含めていません。",
+    "lowest": "lowG#",
+    "highest": "mid2G",
+    "quality": "partial",
+    "sourceUrl": "https://keytube.net/song/detail/63",
+    "note": "最低音は監修欄の lowG# を採用。同じページの音域詳細には mid1A# とも表示されている。最高音は自動解析値。",
+    "researchedAt": "2026-11-29"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "sakanaction-sample",
+    "title": "サンプル",
+    "artist": "サカナクション",
+    "vocalistId": "yamaguchi-ichiro",
+    "vocalNote": "ボーカルである山口一郎の楽曲として集計(曲ごとの歌唱パートは出典で未確認)。",
+    "lowest": "mid2A#",
+    "highest": "mid2G#",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/1037",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "sakanaction-native-dancer",
+    "title": "ネイティブダンサー",
+    "artist": "サカナクション",
+    "vocalistId": "yamaguchi-ichiro",
+    "vocalNote": "ボーカルである山口一郎の楽曲として集計(曲ごとの歌唱パートは出典で未確認)。",
+    "lowest": "mid1B",
+    "highest": "hiA#",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/1039",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "sakanaction-identity",
+    "title": "アイデンティティ",
+    "artist": "サカナクション",
+    "vocalistId": "yamaguchi-ichiro",
+    "vocalNote": "ボーカルである山口一郎の楽曲として集計(曲ごとの歌唱パートは出典で未確認)。",
+    "lowest": "mid1B",
+    "highest": "hiB",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/1042",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "sakanaction-yoru-no-odoriko",
+    "title": "夜の踊り子",
+    "artist": "サカナクション",
+    "vocalistId": "yamaguchi-ichiro",
+    "vocalNote": "ボーカルである山口一郎の楽曲として集計(曲ごとの歌唱パートは出典で未確認)。",
+    "lowest": "mid1D",
+    "highest": "hiD",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/1050",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "sakanaction-boku-to-hana",
+    "title": "僕と花",
+    "artist": "サカナクション",
+    "vocalistId": "yamaguchi-ichiro",
+    "vocalNote": "ボーカルである山口一郎の楽曲として集計(曲ごとの歌唱パートは出典で未確認)。",
+    "lowest": "mid1D#",
+    "highest": "mid2G#",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/1049",
+    "researchedAt": "2026-11-29"
+  }
+]

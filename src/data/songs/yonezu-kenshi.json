@@ -1,0 +1,106 @@
+[
+  {
+    "id": "yonezu-unbelievers",
+    "title": "アンビリーバーズ",
+    "artist": "米津玄師",
+    "vocalistId": "yonezu-kenshi",
+    "lowest": "mid1C",
+    "highest": "hiA#",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/10",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "yonezu-vivi",
+    "title": "vivi",
+    "artist": "米津玄師",
+    "vocalistId": "yonezu-kenshi",
+    "lowest": "mid1A#",
+    "chestHighest": "mid2F",
+    "falsettoHighest": "mid2G#",
+    "quality": "supervised",
+    "sourceUrl": "https://keytube.net/song/detail/2",
+    "note": "出典の監修情報(最低音 mid1A#、地声最高音 mid2F、裏声最高音 mid2G#)を採用。自動解析値の最低音は mid1B。",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "yonezu-peace-sign",
+    "title": "ピースサイン",
+    "artist": "米津玄師",
+    "vocalistId": "yonezu-kenshi",
+    "lowest": "mid1D#",
+    "highest": "mid2G#",
+    "quality": "supervised",
+    "sourceUrl": "https://keytube.net/song/detail/15",
+    "note": "出典の監修欄に最低音 mid1D#・最高音 mid2G# が歌詞フレーズ付きで掲載されている。",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "yonezu-metronome",
+    "title": "メトロノーム",
+    "artist": "米津玄師",
+    "vocalistId": "yonezu-kenshi",
+    "lowest": "mid1C",
+    "highest": "hiC",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/11",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "yonezu-poppin-apathy",
+    "title": "ポッピンアパシー",
+    "artist": "米津玄師",
+    "vocalistId": "yonezu-kenshi",
+    "lowest": "mid1D#",
+    "highest": "mid2G#",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/9",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "yonezu-1991",
+    "title": "1991",
+    "artist": "米津玄師",
+    "vocalistId": "yonezu-kenshi",
+    "lowest": "mid1F",
+    "highest": "hiD",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/152407",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "yonezu-iris-out",
+    "title": "IRIS OUT",
+    "artist": "米津玄師",
+    "vocalistId": "yonezu-kenshi",
+    "lowest": "mid1A#",
+    "highest": "hiB",
+    "quality": "partial",
+    "sourceUrl": "https://keytube.net/song/detail/147410",
+    "note": "最高音は監修欄の hiB を採用(自動解析値は hiA)。最低音は自動解析値。",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "yonezu-plazma",
+    "title": "Plazma",
+    "artist": "米津玄師",
+    "vocalistId": "yonezu-kenshi",
+    "lowest": "mid1D",
+    "highest": "hiC",
+    "quality": "partial",
+    "sourceUrl": "https://keytube.net/song/detail/119228",
+    "note": "最高音は監修欄の hiC を採用(自動解析値は hiA#)。最低音は自動解析値。",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "yonezu-m87",
+    "title": "M八七",
+    "artist": "米津玄師",
+    "vocalistId": "yonezu-kenshi",
+    "lowest": "mid1C#",
+    "highest": "hiB",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/105405",
+    "researchedAt": "2026-11-29"
+  }
+]

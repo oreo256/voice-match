@@ -1,0 +1,112 @@
+[
+  {
+    "id": "sekaowa-habit",
+    "title": "Habit",
+    "artist": "SEKAI NO OWARI",
+    "vocalistId": "fukase",
+    "vocalNote": "メインボーカルであるFukaseの楽曲として集計(曲ごとの歌唱パートは出典で未確認)。",
+    "lowest": "mid1C",
+    "highest": "mid2F",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/77062",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "sekaowa-subete-ga-kowareta-yoru-ni",
+    "title": "すべてが壊れた夜に",
+    "artist": "SEKAI NO OWARI",
+    "vocalistId": "fukase",
+    "vocalNote": "メインボーカルであるFukaseの楽曲として集計(曲ごとの歌唱パートは出典で未確認)。",
+    "lowest": "mid1D",
+    "highest": "hiC#",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/35648",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "sekaowa-family",
+    "title": "family",
+    "artist": "SEKAI NO OWARI",
+    "vocalistId": "fukase",
+    "vocalNote": "メインボーカルであるFukaseの楽曲として集計(曲ごとの歌唱パートは出典で未確認)。",
+    "lowest": "mid1B",
+    "highest": "hiC",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/81789",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "sekaowa-umbrella",
+    "title": "umbrella",
+    "artist": "SEKAI NO OWARI",
+    "vocalistId": "fukase",
+    "vocalNote": "メインボーカルであるFukaseの楽曲として集計(曲ごとの歌唱パートは出典で未確認)。",
+    "lowest": "mid1D",
+    "highest": "hiC",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/27430",
+    "note": "出典ページに最低音の歌詞フレーズ付き掲載があるが、監修済みかはページ上で明言されていないため自動解析として扱う。",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "sekaowa-fight-music",
+    "title": "Fight Music",
+    "artist": "SEKAI NO OWARI",
+    "vocalistId": "fukase",
+    "vocalNote": "メインボーカルであるFukaseの楽曲として集計(曲ごとの歌唱パートは出典で未確認)。",
+    "lowest": "mid1E",
+    "highest": "hiC",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/30899",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "sekaowa-shuhasu",
+    "title": "周波数",
+    "artist": "SEKAI NO OWARI",
+    "vocalistId": "fukase",
+    "vocalNote": "メインボーカルであるFukaseの楽曲として集計(曲ごとの歌唱パートは出典で未確認)。",
+    "lowest": "mid1C",
+    "highest": "mid2G#",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/51532",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "sekaowa-blue-flower",
+    "title": "Blue Flower",
+    "artist": "SEKAI NO OWARI",
+    "vocalistId": "fukase",
+    "vocalNote": "メインボーカルであるFukaseの楽曲として集計(曲ごとの歌唱パートは出典で未確認)。",
+    "lowest": "mid1C",
+    "highest": "hiC",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/35647",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "sekaowa-honoo-to-mori-no-carnival",
+    "title": "炎と森のカーニバル",
+    "artist": "SEKAI NO OWARI",
+    "vocalistId": "fukase",
+    "vocalNote": "メインボーカルであるFukaseの楽曲として集計(曲ごとの歌唱パートは出典で未確認)。",
+    "lowest": "mid1C#",
+    "highest": "hiA",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/885",
+    "note": "出典ページに最低音の歌詞フレーズ付き掲載があるが、監修済みかはページ上で明言されていないため自動解析として扱う。",
+    "researchedAt": "2026-11-29"
+  },
+  {
+    "id": "sekaowa-mitsu-no-tsuki",
+    "title": "蜜の月",
+    "artist": "SEKAI NO OWARI",
+    "vocalistId": "fukase",
+    "vocalNote": "メインボーカルであるFukaseの楽曲として集計(曲ごとの歌唱パートは出典で未確認)。",
+    "lowest": "mid1C#",
+    "highest": "mid2F#",
+    "quality": "analysis",
+    "sourceUrl": "https://keytube.net/song/detail/29182",
+    "researchedAt": "2026-11-29"
+  }
+]
